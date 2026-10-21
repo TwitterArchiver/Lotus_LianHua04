@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2002670122767667200",
+    "conversation_id": "2108286588669366579",
+    "created_at": "2026-10-08T20:01:07.000Z",
+    "display_text_range": [
+      0,
+      71
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T21:01:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108286588669366579"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1774642304835256321",
+          "start": 3,
+          "username": "GodIdolizesMe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108286588669366579",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6989
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107900067080233061",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @GodIdolizesMe: deus me dê paciência pq se me der coragem eu me mato"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2002670122767667200",
+        "conversation_id": "2108286588669366579",
+        "created_at": "2026-10-08T20:01:07.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T21:01:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108286588669366579"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1774642304835256321",
+              "start": 3,
+              "username": "GodIdolizesMe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108286588669366579",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6989
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107900067080233061",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @GodIdolizesMe: deus me dê paciência pq se me der coragem eu me mato"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1774642304835256321",
+        "conversation_id": "2107900067080233061",
+        "created_at": "2026-10-07T18:25:13.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T19:25:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107900067080233061"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107900067080233061",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 701,
+          "impression_count": 181922,
+          "like_count": 19459,
+          "quote_count": 109,
+          "reply_count": 23,
+          "retweet_count": 6989
+        },
+        "reply_settings": "everyone",
+        "text": "deus me dê paciência pq se me der coragem eu me mato"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-21T09:19:17.000Z",
+        "description": "出售人造自來血、懵仔針、逍遙散、藥丸(清新綠)、藥粉(純潔白)、藥水(典雅棕)、萬寶路香煙購買請call9797-997",
+        "id": "2002670122767667200",
+        "is_identity_verified": false,
+        "location": "骨多摩多星球",
+        "most_recent_tweet_id": "2108286588669366579",
+        "name": "Lotus",
+        "pinned_tweet_id": "2048218295354999123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2002670122767667200/1791023220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053088047370285056/zX-PRqYc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 270,
+          "following_count": 22,
+          "like_count": 2425,
+          "listed_count": 0,
+          "media_count": 355,
+          "tweet_count": 4748
+        },
+        "url": "",
+        "username": "Lotus_LianHua04",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-01T03:38:16.000Z",
+        "description": "ಣ𓈒ֵ۫ ˚ ̣ㅤㅤstayㅤ orㅤ just ㅤ.ㅤ.ㅤ.ㅤ \nㅤㅤleaveㅤ meㅤ beㅤ❕\nㅤ    @folhaswwww  ♡",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 68,
+                "start": 57,
+                "username": "folhaswwww"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "NonbinaryᅠEle-Dele.Com",
+                "end": 23,
+                "expanded_url": "https://xn--NonbinaryEle-Dele-8q7d.Com",
+                "start": 0,
+                "url": "https://t.co/k37ZpFWs7v"
+              }
+            ]
+          }
+        },
+        "id": "1774642304835256321",
+        "is_identity_verified": false,
+        "location": "⡞⠳⣄⣀⣠⠞⢷ ֹ۪",
+        "most_recent_tweet_id": "2108263227813433472",
+        "name": "angelyco #ELENÃO",
+        "pinned_tweet_id": "2101689898436645188",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1774642304835256321/1787207718",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090326661531156480/oMLrxAJJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 131,
+          "following_count": 130,
+          "like_count": 51101,
+          "listed_count": 1,
+          "media_count": 278,
+          "tweet_count": 5938
+        },
+        "url": "https://t.co/k37ZpFWs7v",
+        "username": "GodIdolizesMe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

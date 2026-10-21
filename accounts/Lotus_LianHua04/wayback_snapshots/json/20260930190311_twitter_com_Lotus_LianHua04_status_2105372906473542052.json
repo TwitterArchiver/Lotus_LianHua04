@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2002670122767667200",
+    "conversation_id": "2105372906473542052",
+    "created_at": "2026-09-30T19:03:11.000Z",
+    "display_text_range": [
+      0,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-30T20:03:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105372906473542052"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1404492420734128130",
+          "start": 3,
+          "username": "iraking_94"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105372906473542052",
+    "lang": "fr",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105058132351443103",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @iraking_94: Moi et les Marlboro Red contre le monde"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2002670122767667200",
+        "conversation_id": "2105372906473542052",
+        "created_at": "2026-09-30T19:03:11.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T20:03:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105372906473542052"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1404492420734128130",
+              "start": 3,
+              "username": "iraking_94"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105372906473542052",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105058132351443103",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @iraking_94: Moi et les Marlboro Red contre le monde"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1404492420734128130",
+        "conversation_id": "2105058132351443103",
+        "created_at": "2026-09-29T22:12:23.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-29T23:12:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105058132351443103"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/autsitedetp/st…",
+              "end": 63,
+              "expanded_url": "https://twitter.com/autsitedetp/status/2104972466598613403",
+              "start": 40,
+              "url": "https://t.co/CYeYmGxdnS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105058132351443103",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 4059,
+          "like_count": 52,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104972466598613403",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Moi et les Marlboro Red contre le monde https://t.co/CYeYmGxdnS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-21T09:19:17.000Z",
+        "description": "出售人造自來血、懵仔針、逍遙散、藥丸(清新綠)、藥粉(純潔白)、藥水(典雅棕)、萬寶路香煙購買請call9797-997",
+        "id": "2002670122767667200",
+        "is_identity_verified": false,
+        "location": "骨多摩多星球",
+        "most_recent_tweet_id": "2105372906473542052",
+        "name": "Lotus",
+        "pinned_tweet_id": "2048218295354999123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2002670122767667200/1787827948",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053088047370285056/zX-PRqYc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 264,
+          "following_count": 22,
+          "like_count": 2363,
+          "listed_count": 0,
+          "media_count": 348,
+          "tweet_count": 4638
+        },
+        "url": "",
+        "username": "Lotus_LianHua04",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-14T17:35:03.000Z",
+        "description": "🇮🇶 | conditionné à décevoir.",
+        "id": "1404492420734128130",
+        "is_identity_verified": false,
+        "location": "Abu Dhabi / Paris ",
+        "most_recent_tweet_id": "2105358219296317488",
+        "name": "🕸️",
+        "pinned_tweet_id": "1983590686080561502",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1404492420734128130/1756408857",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097036437333884929/ESL8H_Ya_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1066,
+          "following_count": 468,
+          "like_count": 17167,
+          "listed_count": 0,
+          "media_count": 2064,
+          "tweet_count": 20118
+        },
+        "url": "",
+        "username": "iraking_94",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

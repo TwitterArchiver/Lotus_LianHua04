@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2002670122767667200",
+    "conversation_id": "2106874239932318054",
+    "created_at": "2026-10-04T22:28:57.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T23:28:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106874239932318054"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1379203634530033673",
+          "start": 3,
+          "username": "BlackIntegral"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106874239932318054",
+    "lang": "ru",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3034
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106647306594373895",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @BlackIntegral: Я не религиозный человек но однажды я читала фик где у одного перса крестик во время секса раскачивался прямо перед лицо…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2002670122767667200",
+        "conversation_id": "2106874239932318054",
+        "created_at": "2026-10-04T22:28:57.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T23:28:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106874239932318054"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1379203634530033673",
+              "start": 3,
+              "username": "BlackIntegral"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106874239932318054",
+        "lang": "ru",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3034
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106647306594373895",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @BlackIntegral: Я не религиозный человек но однажды я читала фик где у одного перса крестик во время секса раскачивался прямо перед лицо…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1379203634530033673",
+        "conversation_id": "2106647306594373895",
+        "created_at": "2026-10-04T07:27:12.000Z",
+        "display_text_range": [
+          0,
+          278
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T08:27:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106647306594373895"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106647306594373895",
+        "lang": "ru",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6113,
+          "impression_count": 502104,
+          "like_count": 32419,
+          "quote_count": 544,
+          "reply_count": 54,
+          "retweet_count": 3034
+        },
+        "reply_settings": "everyone",
+        "text": "Я не религиозный человек но однажды я читала фик где у одного перса крестик во время секса раскачивался прямо перед лицом другого а тот другой со слезами смотрел на крест и молил бога полюбить этого человека так же сильно, как тот любит его - и что-то во мне поменялось навсегда"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-21T09:19:17.000Z",
+        "description": "出售人造自來血、懵仔針、逍遙散、藥丸(清新綠)、藥粉(純潔白)、藥水(典雅棕)、萬寶路香煙購買請call9797-997",
+        "id": "2002670122767667200",
+        "is_identity_verified": false,
+        "location": "骨多摩多星球",
+        "most_recent_tweet_id": "2106874239932318054",
+        "name": "Lotus",
+        "pinned_tweet_id": "2048218295354999123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2002670122767667200/1791023220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053088047370285056/zX-PRqYc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 269,
+          "following_count": 23,
+          "like_count": 2401,
+          "listed_count": 0,
+          "media_count": 352,
+          "tweet_count": 4691
+        },
+        "url": "",
+        "username": "Lotus_LianHua04",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-04-05T22:46:00.000Z",
+        "description": "ᴹʸˢᵗᵉʳʸ ᵒᶠ ˡᵃᶜᵏ```ˢᵗᵃᵇᵇⁱⁿᵍ ˢᵗᵃʳˢ ᵗʰʳᵒᵘᵍʰ ᵐʸ ᵇᵃᶜᵏ˚࿔. ݁\n20/she'her/infj/Today by Tomorrow stan/epic autism win/соблюдаю щитпост/!🕊 and I hate hate",
+        "id": "1379203634530033673",
+        "is_identity_verified": false,
+        "location": "спанчбоблэнд",
+        "most_recent_tweet_id": "2106831549366948304",
+        "name": "мультиИнтеграл.・゜゜・",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1379203634530033673/1765361624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093015839934918656/kCwNO1We_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3437,
+          "following_count": 67,
+          "like_count": 179405,
+          "listed_count": 38,
+          "media_count": 4913,
+          "tweet_count": 12244
+        },
+        "url": "",
+        "username": "BlackIntegral",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

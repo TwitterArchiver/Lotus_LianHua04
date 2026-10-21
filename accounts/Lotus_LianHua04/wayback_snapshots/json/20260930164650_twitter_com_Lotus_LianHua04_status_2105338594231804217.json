@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2002670122767667200",
+    "conversation_id": "2105338594231804217",
+    "created_at": "2026-09-30T16:46:50.000Z",
+    "display_text_range": [
+      0,
+      101
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-30T17:46:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105338594231804217"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2102601873622487040",
+          "start": 3,
+          "username": "devocionmuerta"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105338594231804217",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 372
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105110985023385722",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @devocionmuerta: te das cuenta de que estas en la mierda cuando te fumas más de 6 puchos en un día"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2002670122767667200",
+        "conversation_id": "2105338594231804217",
+        "created_at": "2026-09-30T16:46:50.000Z",
+        "display_text_range": [
+          0,
+          101
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T17:46:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105338594231804217"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2102601873622487040",
+              "start": 3,
+              "username": "devocionmuerta"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105338594231804217",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 372
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105110985023385722",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @devocionmuerta: te das cuenta de que estas en la mierda cuando te fumas más de 6 puchos en un día"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2102601873622487040",
+        "conversation_id": "2105110985023385722",
+        "created_at": "2026-09-30T01:42:24.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T02:42:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105110985023385722"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2105110985023385722",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 26,
+          "impression_count": 17999,
+          "like_count": 1659,
+          "quote_count": 58,
+          "reply_count": 22,
+          "retweet_count": 372
+        },
+        "reply_settings": "everyone",
+        "text": "te das cuenta de que estas en la mierda cuando te fumas más de 6 puchos en un día"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-21T09:19:17.000Z",
+        "description": "出售人造自來血、懵仔針、逍遙散、藥丸(清新綠)、藥粉(純潔白)、藥水(典雅棕)、萬寶路香煙購買請call9797-997",
+        "id": "2002670122767667200",
+        "is_identity_verified": false,
+        "location": "骨多摩多星球",
+        "most_recent_tweet_id": "2105338594231804217",
+        "name": "Lotus",
+        "pinned_tweet_id": "2048218295354999123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2002670122767667200/1787827948",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053088047370285056/zX-PRqYc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 264,
+          "following_count": 22,
+          "like_count": 2362,
+          "listed_count": 0,
+          "media_count": 348,
+          "tweet_count": 4636
+        },
+        "url": "",
+        "username": "Lotus_LianHua04",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-23T03:38:53.000Z",
+        "description": "",
+        "id": "2102601873622487040",
+        "is_identity_verified": false,
+        "location": "Supercoven (1998)",
+        "most_recent_tweet_id": "2105321989481095572",
+        "name": "☥",
+        "pinned_tweet_id": "2104002122492645546",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102601873622487040/1790557837",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105109426147336192/VTA7ejNW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 66,
+          "following_count": 66,
+          "like_count": 217,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 55
+        },
+        "url": "",
+        "username": "devocionmuerta",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

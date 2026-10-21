@@ -1,0 +1,305 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2002670122767667200",
+    "conversation_id": "2107253160817684660",
+    "created_at": "2026-10-06T01:15:28.000Z",
+    "display_text_range": [
+      16,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T02:15:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107278535341855131"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2087350361531219968",
+          "start": 0,
+          "username": "mordlust462058"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107278535341855131",
+    "in_reply_to_user_id": "2087350361531219968",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107253160817684660",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mordlust462058 你第一次发的时候我把“籠子當中”里的子当看成子宫了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 946,
+        "media_key": "3_2107253148398264320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT53kuIaIAARtBy.jpg",
+        "width": 2048
+      },
+      {
+        "height": 946,
+        "media_key": "3_2107253146720620544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT53kn4bUAAUMMC.jpg",
+        "width": 2048
+      },
+      {
+        "height": 946,
+        "media_key": "3_2107253146720550912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT53kn4aQAA_p8D.jpg",
+        "width": 2048
+      },
+      {
+        "height": 946,
+        "media_key": "3_2107253148389978112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT53kuGbsAAPiwo.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2002670122767667200",
+        "conversation_id": "2107253160817684660",
+        "created_at": "2026-10-06T01:15:28.000Z",
+        "display_text_range": [
+          16,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T02:15:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107278535341855131"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2087350361531219968",
+              "start": 0,
+              "username": "mordlust462058"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107278535341855131",
+        "in_reply_to_user_id": "2087350361531219968",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107253160817684660",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mordlust462058 你第一次发的时候我把“籠子當中”里的子当看成子宫了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107253148398264320",
+            "3_2107253146720620544",
+            "3_2107253146720550912",
+            "3_2107253148389978112"
+          ]
+        },
+        "author_id": "2087350361531219968",
+        "conversation_id": "2107253160817684660",
+        "created_at": "2026-10-05T23:34:39.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T00:34:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107253160817684660"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hTNypVaRTV",
+              "end": 41,
+              "expanded_url": "https://x.com/mordlust462058/status/2107253160817684660/photo/1",
+              "media_key": "3_2107253148398264320",
+              "start": 18,
+              "url": "https://t.co/hTNypVaRTV"
+            },
+            {
+              "display_url": "pic.x.com/hTNypVaRTV",
+              "end": 41,
+              "expanded_url": "https://x.com/mordlust462058/status/2107253160817684660/photo/1",
+              "media_key": "3_2107253146720620544",
+              "start": 18,
+              "url": "https://t.co/hTNypVaRTV"
+            },
+            {
+              "display_url": "pic.x.com/hTNypVaRTV",
+              "end": 41,
+              "expanded_url": "https://x.com/mordlust462058/status/2107253160817684660/photo/1",
+              "media_key": "3_2107253146720550912",
+              "start": 18,
+              "url": "https://t.co/hTNypVaRTV"
+            },
+            {
+              "display_url": "pic.x.com/hTNypVaRTV",
+              "end": 41,
+              "expanded_url": "https://x.com/mordlust462058/status/2107253160817684660/photo/1",
+              "media_key": "3_2107253148389978112",
+              "start": 18,
+              "url": "https://t.co/hTNypVaRTV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107253160817684660",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107253148398264320"
+          },
+          {
+            "media_key": "3_2107253146720620544"
+          },
+          {
+            "media_key": "3_2107253146720550912"
+          },
+          {
+            "media_key": "3_2107253148389978112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 31,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "這個是我玩到過最腦子有病的二遊人物 https://t.co/hTNypVaRTV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-21T09:19:17.000Z",
+        "description": "出售人造自來血、懵仔針、逍遙散、藥丸(清新綠)、藥粉(純潔白)、藥水(典雅棕)、萬寶路香煙購買請call9797-997",
+        "id": "2002670122767667200",
+        "is_identity_verified": false,
+        "location": "骨多摩多星球",
+        "most_recent_tweet_id": "2107278535341855131",
+        "name": "Lotus",
+        "pinned_tweet_id": "2048218295354999123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2002670122767667200/1791023220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053088047370285056/zX-PRqYc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 271,
+          "following_count": 23,
+          "like_count": 2415,
+          "listed_count": 0,
+          "media_count": 354,
+          "tweet_count": 4709
+        },
+        "url": "",
+        "username": "Lotus_LianHua04",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-12T01:34:34.000Z",
+        "description": "戀母癖：@demo37237",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 4,
+                "username": "demo37237"
+              }
+            ]
+          }
+        },
+        "id": "2087350361531219968",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107277175816859915",
+        "name": "寶山狼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2087350361531219968/1789982396",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107255141258956800/py-X2oYH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 50,
+          "following_count": 83,
+          "like_count": 135,
+          "listed_count": 0,
+          "media_count": 46,
+          "tweet_count": 615
+        },
+        "url": "",
+        "username": "mordlust462058",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

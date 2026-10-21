@@ -1,0 +1,192 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106933644086394880",
+        "3_2106933644086415360"
+      ]
+    },
+    "author_id": "2002670122767667200",
+    "conversation_id": "2106933669978083410",
+    "created_at": "2026-10-05T02:25:06.000Z",
+    "display_text_range": [
+      0,
+      0
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T03:25:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2106933669978083410"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/CuG5uAAPNz",
+          "end": 23,
+          "expanded_url": "https://x.com/Lotus_LianHua04/status/2106933669978083410/photo/1",
+          "media_key": "3_2106933644086394880",
+          "start": 0,
+          "url": "https://t.co/CuG5uAAPNz"
+        },
+        {
+          "display_url": "pic.x.com/CuG5uAAPNz",
+          "end": 23,
+          "expanded_url": "https://x.com/Lotus_LianHua04/status/2106933669978083410/photo/1",
+          "media_key": "3_2106933644086415360",
+          "start": 0,
+          "url": "https://t.co/CuG5uAAPNz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106933669978083410",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2106933644086394880"
+      },
+      {
+        "media_key": "3_2106933644086415360"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "https://t.co/CuG5uAAPNz"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2106933644086394880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT1U_H0WwAArl-P.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2106933644086415360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT1U_H0XEAAyoWI.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106933644086394880",
+            "3_2106933644086415360"
+          ]
+        },
+        "author_id": "2002670122767667200",
+        "conversation_id": "2106933669978083410",
+        "created_at": "2026-10-05T02:25:06.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T03:25:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106933669978083410"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CuG5uAAPNz",
+              "end": 23,
+              "expanded_url": "https://x.com/Lotus_LianHua04/status/2106933669978083410/photo/1",
+              "media_key": "3_2106933644086394880",
+              "start": 0,
+              "url": "https://t.co/CuG5uAAPNz"
+            },
+            {
+              "display_url": "pic.x.com/CuG5uAAPNz",
+              "end": 23,
+              "expanded_url": "https://x.com/Lotus_LianHua04/status/2106933669978083410/photo/1",
+              "media_key": "3_2106933644086415360",
+              "start": 0,
+              "url": "https://t.co/CuG5uAAPNz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106933669978083410",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2106933644086394880"
+          },
+          {
+            "media_key": "3_2106933644086415360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/CuG5uAAPNz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-21T09:19:17.000Z",
+        "description": "出售人造自來血、懵仔針、逍遙散、藥丸(清新綠)、藥粉(純潔白)、藥水(典雅棕)、萬寶路香煙購買請call9797-997",
+        "id": "2002670122767667200",
+        "is_identity_verified": false,
+        "location": "骨多摩多星球",
+        "most_recent_tweet_id": "2106933669978083410",
+        "name": "Lotus",
+        "pinned_tweet_id": "2048218295354999123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2002670122767667200/1791023220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053088047370285056/zX-PRqYc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 270,
+          "following_count": 23,
+          "like_count": 2400,
+          "listed_count": 0,
+          "media_count": 353,
+          "tweet_count": 4696
+        },
+        "url": "",
+        "username": "Lotus_LianHua04",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

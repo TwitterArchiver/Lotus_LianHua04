@@ -1,0 +1,213 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106848986959126528"
+      ]
+    },
+    "author_id": "2002670122767667200",
+    "conversation_id": "2106849009390473486",
+    "created_at": "2026-10-04T20:48:41.000Z",
+    "display_text_range": [
+      0,
+      85
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T21:48:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2106849009390473486"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2087350361531219968",
+          "start": 0,
+          "username": "mordlust462058"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/7KXvhEzUNe",
+          "end": 109,
+          "expanded_url": "https://x.com/Lotus_LianHua04/status/2106849009390473486/photo/1",
+          "media_key": "3_2106848986959126528",
+          "start": 86,
+          "url": "https://t.co/7KXvhEzUNe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106849009390473486",
+    "in_reply_to_user_id": "2087350361531219968",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2106848986959126528"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "@mordlust462058 周先生，您说的按摩服务我们没有，我们也不免费提供保险套，我们这里是正经水疗中心，您在我说没有之后就威胁说要给我们店打差评，我也没有办法🙏🙏 https://t.co/7KXvhEzUNe"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2106848986959126528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT0H_bcXIAAXnIZ.jpg",
+        "width": 1021
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106848986959126528"
+          ]
+        },
+        "author_id": "2002670122767667200",
+        "conversation_id": "2106849009390473486",
+        "created_at": "2026-10-04T20:48:41.000Z",
+        "display_text_range": [
+          0,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T21:48:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106849009390473486"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2087350361531219968",
+              "start": 0,
+              "username": "mordlust462058"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/7KXvhEzUNe",
+              "end": 109,
+              "expanded_url": "https://x.com/Lotus_LianHua04/status/2106849009390473486/photo/1",
+              "media_key": "3_2106848986959126528",
+              "start": 86,
+              "url": "https://t.co/7KXvhEzUNe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106849009390473486",
+        "in_reply_to_user_id": "2087350361531219968",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106848986959126528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "@mordlust462058 周先生，您说的按摩服务我们没有，我们也不免费提供保险套，我们这里是正经水疗中心，您在我说没有之后就威胁说要给我们店打差评，我也没有办法🙏🙏 https://t.co/7KXvhEzUNe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-21T09:19:17.000Z",
+        "description": "出售人造自來血、懵仔針、逍遙散、藥丸(清新綠)、藥粉(純潔白)、藥水(典雅棕)、萬寶路香煙購買請call9797-997",
+        "id": "2002670122767667200",
+        "is_identity_verified": false,
+        "location": "骨多摩多星球",
+        "most_recent_tweet_id": "2106849009390473486",
+        "name": "Lotus",
+        "pinned_tweet_id": "2048218295354999123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2002670122767667200/1791023220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053088047370285056/zX-PRqYc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 269,
+          "following_count": 23,
+          "like_count": 2392,
+          "listed_count": 0,
+          "media_count": 352,
+          "tweet_count": 4685
+        },
+        "url": "",
+        "username": "Lotus_LianHua04",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-12T01:34:34.000Z",
+        "description": "戀母癖：@demo37237",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 4,
+                "username": "demo37237"
+              }
+            ]
+          }
+        },
+        "id": "2087350361531219968",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106848196517662754",
+        "name": "民聲殺手",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2087350361531219968/1789982396",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104255256398045184/ivRiGnKA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 47,
+          "following_count": 74,
+          "like_count": 108,
+          "listed_count": 0,
+          "media_count": 39,
+          "tweet_count": 547
+        },
+        "url": "",
+        "username": "mordlust462058",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

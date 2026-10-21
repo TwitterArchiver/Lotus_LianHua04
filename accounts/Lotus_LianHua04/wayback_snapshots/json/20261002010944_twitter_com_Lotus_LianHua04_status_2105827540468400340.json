@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2002670122767667200",
+    "conversation_id": "2105827540468400340",
+    "created_at": "2026-10-02T01:09:44.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-02T02:09:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2105827540468400340"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1751118672217698304",
+          "start": 3,
+          "username": "facsiet"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105827540468400340",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1127
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105518411661148464",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @facsiet: quando Clarice escreveu:\n\n“eu nunca fui livre na minha vida inteira. por dentro, eu sempre me persegui. eu me tornei intoleráv…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2002670122767667200",
+        "conversation_id": "2105827540468400340",
+        "created_at": "2026-10-02T01:09:44.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T02:09:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2105827540468400340"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1751118672217698304",
+              "start": 3,
+              "username": "facsiet"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105827540468400340",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1127
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105518411661148464",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @facsiet: quando Clarice escreveu:\n\n“eu nunca fui livre na minha vida inteira. por dentro, eu sempre me persegui. eu me tornei intoleráv…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1751118672217698304",
+        "conversation_id": "2105518411661148464",
+        "created_at": "2026-10-01T04:41:22.000Z",
+        "display_text_range": [
+          0,
+          242
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T05:41:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105518411661148464"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2105518411661148464",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 452,
+          "impression_count": 34498,
+          "like_count": 3443,
+          "quote_count": 48,
+          "reply_count": 4,
+          "retweet_count": 1127
+        },
+        "reply_settings": "everyone",
+        "text": "quando Clarice escreveu:\n\n“eu nunca fui livre na minha vida inteira. por dentro, eu sempre me persegui. eu me tornei intolerável para mim mesma. vivo numa dualidade dilacerante. eu tenho uma aparente liberdade, mas estou presa dentro de mim.”"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-21T09:19:17.000Z",
+        "description": "出售人造自來血、懵仔針、逍遙散、藥丸(清新綠)、藥粉(純潔白)、藥水(典雅棕)、萬寶路香煙購買請call9797-997",
+        "id": "2002670122767667200",
+        "is_identity_verified": false,
+        "location": "骨多摩多星球",
+        "most_recent_tweet_id": "2105827540468400340",
+        "name": "Lotus",
+        "pinned_tweet_id": "2048218295354999123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2002670122767667200/1787827948",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053088047370285056/zX-PRqYc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 265,
+          "following_count": 22,
+          "like_count": 2371,
+          "listed_count": 0,
+          "media_count": 351,
+          "tweet_count": 4670
+        },
+        "url": "",
+        "username": "Lotus_LianHua04",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-27T05:43:41.000Z",
+        "description": "⠀⠀⠀⠀ ࣪ ׅ ⠀⠀ ⊹ ⠀ 𝟸𝙾𝙾𝟹 ⠀ ⛸️ ` \n ⠀⠀\n⠀⠀𝖺 𝗅𝗂𝗍𝗍𝗅𝖾 𝓻𝓸𝓼𝓮 𝖽𝖺𝗇𝖼𝗂𝗇𝗀 𝗈𝗏𝖾𝗋 𝗍𝗁𝖾 𝗂𝖼𝖾, 𝗅𝖾𝖺𝗏𝗂𝗇𝗀 \n⠀⠀𝗍𝗂𝗇𝑦 𝖽𝗋𝖾𝖺𝗆𝗌 𝖻𝖾𝗁𝗂𝗇𝖽. ⠀ ༄",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/dumbiestblog",
+                "end": 23,
+                "expanded_url": "https://tellonym.me/dumbiestblog",
+                "start": 0,
+                "url": "https://t.co/9RMLGzuIWr"
+              }
+            ]
+          }
+        },
+        "id": "1751118672217698304",
+        "is_identity_verified": false,
+        "location": "Paris, Ile-de-France",
+        "most_recent_tweet_id": "2105551631626748140",
+        "name": "𝒴.",
+        "pinned_tweet_id": "2093067934457266454",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1751118672217698304/1790829439",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105396270911066113/bSRbJMEQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 590,
+          "following_count": 478,
+          "like_count": 2615,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 2205
+        },
+        "url": "https://t.co/9RMLGzuIWr",
+        "username": "facsiet",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

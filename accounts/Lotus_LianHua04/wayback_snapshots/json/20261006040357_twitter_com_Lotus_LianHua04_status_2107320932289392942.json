@@ -1,0 +1,287 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107320172336009216"
+      ],
+      "media_source_tweet_id": [
+        "2107320179818721437"
+      ]
+    },
+    "author_id": "2002670122767667200",
+    "conversation_id": "2107320932289392942",
+    "created_at": "2026-10-06T04:03:57.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T05:03:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107320932289392942"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2087350361531219968",
+          "start": 3,
+          "username": "mordlust462058"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/RFiVI0u3ka",
+          "end": 49,
+          "expanded_url": "https://x.com/mordlust462058/status/2107320179818721437/photo/1",
+          "media_key": "3_2107320172336009216",
+          "start": 26,
+          "url": "https://t.co/RFiVI0u3ka"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107320932289392942",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2107320172336009216"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107320179818721437",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mordlust462058: 重回老本行 https://t.co/RFiVI0u3ka"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1991,
+        "media_key": "3_2107320172336009216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT60iBwaUAAu3sY.jpg",
+        "width": 1497
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107320172336009216"
+          ],
+          "media_source_tweet_id": [
+            "2107320179818721437"
+          ]
+        },
+        "author_id": "2002670122767667200",
+        "conversation_id": "2107320932289392942",
+        "created_at": "2026-10-06T04:03:57.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T05:03:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107320932289392942"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2087350361531219968",
+              "start": 3,
+              "username": "mordlust462058"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RFiVI0u3ka",
+              "end": 49,
+              "expanded_url": "https://x.com/mordlust462058/status/2107320179818721437/photo/1",
+              "media_key": "3_2107320172336009216",
+              "start": 26,
+              "url": "https://t.co/RFiVI0u3ka"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107320932289392942",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107320172336009216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107320179818721437",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mordlust462058: 重回老本行 https://t.co/RFiVI0u3ka"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107320172336009216"
+          ]
+        },
+        "author_id": "2087350361531219968",
+        "conversation_id": "2107320179818721437",
+        "created_at": "2026-10-06T04:00:57.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T05:00:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107320179818721437"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RFiVI0u3ka",
+              "end": 29,
+              "expanded_url": "https://x.com/mordlust462058/status/2107320179818721437/photo/1",
+              "media_key": "3_2107320172336009216",
+              "start": 6,
+              "url": "https://t.co/RFiVI0u3ka"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107320179818721437",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107320172336009216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "重回老本行 https://t.co/RFiVI0u3ka"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-12-21T09:19:17.000Z",
+        "description": "出售人造自來血、懵仔針、逍遙散、藥丸(清新綠)、藥粉(純潔白)、藥水(典雅棕)、萬寶路香煙購買請call9797-997",
+        "id": "2002670122767667200",
+        "is_identity_verified": false,
+        "location": "骨多摩多星球",
+        "most_recent_tweet_id": "2107320932289392942",
+        "name": "Lotus",
+        "pinned_tweet_id": "2048218295354999123",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2002670122767667200/1791023220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053088047370285056/zX-PRqYc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 271,
+          "following_count": 23,
+          "like_count": 2416,
+          "listed_count": 0,
+          "media_count": 354,
+          "tweet_count": 4709
+        },
+        "url": "",
+        "username": "Lotus_LianHua04",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-12T01:34:34.000Z",
+        "description": "戀母癖：@demo37237",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 4,
+                "username": "demo37237"
+              }
+            ]
+          }
+        },
+        "id": "2087350361531219968",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107320179818721437",
+        "name": "寶山狼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2087350361531219968/1789982396",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107255141258956800/py-X2oYH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 50,
+          "following_count": 83,
+          "like_count": 135,
+          "listed_count": 0,
+          "media_count": 47,
+          "tweet_count": 616
+        },
+        "url": "",
+        "username": "mordlust462058",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
